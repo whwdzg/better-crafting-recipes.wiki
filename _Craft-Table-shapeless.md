@@ -1,0 +1,1 @@
+1 amethyst_block=4 amethyst_shard
